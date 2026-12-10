@@ -315,7 +315,11 @@
 
     function cleanKodiTags(text) {
       if (!text) return '';
-      return text.replace(/\[\/?COLOR[^\]]*\]/gi, '').trim();
+      return String(text)
+        .replace(/\[CR\]/gi, ' ')
+        .replace(/\[\/?(B|I|COLOR|LIGHT|UPPERCASE|LOWERCASE|CAPITALIZE)(\s[^\]]*|=[^\]]*)?\]/gi, '')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
     }
 
     const MANUAL_PROJECTS = [
@@ -703,6 +707,9 @@
 
       projects = combined.map((item, index) => ({
         ...item,
+        title: cleanKodiTags(item.title),
+        desc: cleanKodiTags(item.desc),
+        developer: cleanKodiTags(item.developer),
         originalIndex: index,
         userStars: storedStars[item.id] !== undefined ? storedStars[item.id] : 0,
         downloads: storedDownloads[item.id] !== undefined ? storedDownloads[item.id] : 0
