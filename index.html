@@ -24,16 +24,16 @@
           },
           colors: {
             brand: {
-              black: '#030712',
-              dark: '#070d1e',
-              card: '#0b1329',
-              gloss: '#121e3d',
-              border: '#1e3a8a',
-              cyan: '#00f0ff',
-              blue: '#0066ff',
-              neon: '#38bdf8',
-              royal: '#1d4ed8',
-              deep: '#0f172a'
+              black: '#050505',
+              dark: '#0a0a0a',
+              card: '#0d0d0d',
+              gloss: '#171717',
+              border: '#14532d',
+              cyan: '#22c55e',
+              blue: '#3b82f6',
+              neon: '#4ade80',
+              royal: '#16a34a',
+              deep: '#111111'
             }
           }
         }
@@ -43,11 +43,11 @@
 
   <style>
     body {
-      background-color: #030712;
+      background-color: #050505;
       background-image: 
-        radial-gradient(circle at 20% 15%, rgba(0, 240, 255, 0.12) 0%, transparent 40%),
-        radial-gradient(circle at 80% 60%, rgba(0, 102, 255, 0.15) 0%, transparent 50%),
-        radial-gradient(circle at 50% 90%, rgba(29, 78, 216, 0.1) 0%, transparent 60%);
+        radial-gradient(circle at 20% 15%, rgba(34, 197, 94, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 80% 60%, rgba(249, 115, 22, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 50% 90%, rgba(59, 130, 246, 0.05) 0%, transparent 60%);
       background-attachment: fixed;
     }
 
@@ -74,102 +74,103 @@
     .glossy-button:hover::after { left: 130%; }
 
     .neon-card {
-      background: rgba(11, 19, 41, 0.8);
+      background: rgba(13, 13, 13, 0.85);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(0, 240, 255, 0.2);
+      border: 1px solid rgba(34, 197, 94, 0.2);
       box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.4), inset 0 1px 1px 0 rgba(255, 255, 255, 0.15);
       transition: all 0.3s ease;
     }
     .neon-card:hover {
-      border-color: rgba(0, 240, 255, 0.5);
-      box-shadow: 0 0 20px rgba(0, 240, 255, 0.25);
+      border-color: rgba(34, 197, 94, 0.5);
+      box-shadow: 0 0 20px rgba(34, 197, 94, 0.25);
       transform: translateY(-2px);
     }
 
-    .text-glossy-cyan {
-      background: linear-gradient(180deg, #ffffff 0%, #a5f3fc 45%, #00f0ff 70%, #0066ff 100%);
+    .text-glossy {
+      background: linear-gradient(180deg, #ffffff 0%, #bbf7d0 45%, #22c55e 70%, #16a34a 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      text-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+      text-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
     }
 
     .bg-grid-pattern {
       background-size: 30px 30px;
       background-image: 
-        linear-gradient(to right, rgba(0, 240, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+        linear-gradient(to right, rgba(34, 197, 94, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 197, 94, 0.03) 1px, transparent 1px);
     }
 
     ::-webkit-scrollbar { width: 6px; height: 4px; }
-    ::-webkit-scrollbar-track { background: #030712; }
-    ::-webkit-scrollbar-thumb { background: #1e3a8a; border-radius: 3px; border: 1px solid #00f0ff; }
-    ::-webkit-scrollbar-thumb:hover { background: #00f0ff; }
+    ::-webkit-scrollbar-track { background: #050505; }
+    ::-webkit-scrollbar-thumb { background: #14532d; border-radius: 3px; border: 1px solid #22c55e; }
+    ::-webkit-scrollbar-thumb:hover { background: #22c55e; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
-<body class="text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-cyan-500 selection:text-black">
+<body class="text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-green-500 selection:text-black">
 
   <div class="fixed inset-0 bg-grid-pattern pointer-events-none z-0"></div>
 
   <div class="relative z-10 flex-col flex min-h-screen">
 
-    <header class="border-b border-cyan-500/30 bg-brand-dark/95 backdrop-blur-md sticky top-0 z-40 shadow-lg w-full">
+    <header class="border-b border-green-500/30 bg-brand-dark/95 backdrop-blur-md sticky top-0 z-40 shadow-lg w-full">
       <div class="w-full px-4 sm:px-8 py-3 flex items-center justify-between gap-4">
         
         <div class="flex items-center space-x-3 cursor-pointer" onclick="resetFilters()">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 via-blue-600 to-indigo-900 p-0.5 shadow-[0_0_15px_rgba(0,240,255,0.6)] glossy-reflection flex-shrink-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-green-400 via-green-600 to-neutral-900 p-0.5 shadow-[0_0_15px_rgba(34, 197, 94,0.6)] glossy-reflection flex-shrink-0">
             <div class="w-full h-full bg-brand-black rounded-[10px] flex items-center justify-center">
-              <i class="fa-solid fa-layer-group text-base text-cyan-400 animate-pulse"></i>
+              <i class="fa-solid fa-layer-group text-base text-green-400 animate-pulse"></i>
             </div>
           </div>
           <div>
-            <h1 class="font-display font-black text-sm sm:text-lg tracking-wider text-glossy-cyan uppercase flex items-center gap-2">
+            <h1 class="font-display font-black text-sm sm:text-lg tracking-wider text-glossy uppercase flex items-center gap-2">
               IT('s) <span class="text-white drop-shadow-[0_0_8px_rgba(255,255,255,0.8)]">Possible</span>
-              <span class="text-[9px] font-sans px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-400/45">SHOWCASE</span>
+              <span class="text-[9px] font-sans px-1.5 py-0.5 rounded bg-green-500/20 text-green-300 border border-green-400/45">SHOWCASE</span>
             </h1>
-            <p class="text-[11px] text-cyan-300 font-medium tracking-wide flex items-center gap-1.5">
-              <i class="fa-solid fa-code-merge text-[10px] text-amber-400"></i> Curated by mr-evil1 & zusatzmetall
+            <p class="text-[11px] text-green-300 font-medium tracking-wide flex items-center gap-1.5">
+              <i class="fa-solid fa-code-merge text-[10px] text-orange-400"></i> Curated by mr-evil1 & zusatzmetall
             </p>
           </div>
         </div>
 
-        <div class="flex items-center space-x-3 sm:space-x-4 text-xs bg-brand-black/80 px-4 py-2 rounded-xl border border-cyan-500/30 shadow-[0_0_10px_rgba(0,240,255,0.15)] flex-shrink-0">
+        <div class="flex items-center space-x-3 sm:space-x-4 text-xs bg-brand-black/80 px-4 py-2 rounded-xl border border-green-500/30 shadow-[0_0_10px_rgba(34, 197, 94,0.15)] flex-shrink-0">
           <div class="flex items-center space-x-1.5">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+            <span class="w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
             <span class="hidden sm:inline text-slate-400">Status:</span>
-            <span id="repo-status" class="text-cyan-400 font-bold">Lade Repo...</span>
+            <span id="repo-status" class="text-green-400 font-bold">Lade Repo...</span>
           </div>
           <div class="h-3.5 w-px bg-slate-800"></div>
           <div>
             <span class="hidden sm:inline text-slate-400">Einträge:</span>
-            <span id="stat-count" class="text-cyan-400 font-bold">0</span>
+            <span id="stat-count" class="text-green-400 font-bold">0</span>
           </div>
           <div class="h-3.5 w-px bg-slate-800"></div>
           <div>
             <span class="hidden sm:inline text-slate-400">Downloads:</span>
-            <span id="stat-downloads" class="text-cyan-300 font-bold">0</span>
+            <span id="stat-downloads" class="text-green-300 font-bold">0</span>
           </div>
         </div>
 
       </div>
+      <div class="h-0.5 w-full bg-gradient-to-r from-green-500 via-orange-500 to-red-500"></div>
     </header>
 
     <section class="relative w-full px-4 sm:px-8 pt-4 pb-2">
-      <div class="w-full flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 bg-brand-dark/90 p-3 rounded-xl border border-cyan-500/20 glossy-reflection mb-3 shadow-lg">
+      <div class="w-full flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 bg-brand-dark/90 p-3 rounded-xl border border-green-500/20 glossy-reflection mb-3 shadow-lg">
         
         <div class="relative flex-1">
-          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-cyan-400 text-xs"></i>
-          <input type="text" id="search-input" oninput="handleSearch()" placeholder="Suche nach Addons, Apps, Tools..." class="w-full bg-brand-black/90 border border-cyan-500/30 rounded-lg pl-10 pr-8 py-2 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-400 shadow-inner" />
-          <button id="clear-search" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-cyan-400 text-xs">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-green-400 text-xs"></i>
+          <input type="text" id="search-input" oninput="handleSearch()" placeholder="Suche nach Addons, Apps, Tools..." class="w-full bg-brand-black/90 border border-green-500/30 rounded-lg pl-10 pr-8 py-2 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-green-400 shadow-inner" />
+          <button id="clear-search" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-green-400 text-xs">
             <i class="fa-solid fa-circle-xmark"></i>
           </button>
         </div>
 
         <div class="flex items-center justify-between lg:justify-end gap-3">
           <div class="flex items-center space-x-2">
-            <span class="text-[11px] font-medium text-slate-400 whitespace-nowrap"><i class="fa-solid fa-sort mr-1 text-cyan-400"></i>Sort:</span>
-            <select id="sort-select" onchange="renderToplist()" class="bg-brand-black border border-cyan-500/30 text-xs text-cyan-300 font-semibold rounded-lg px-3 py-2 focus:outline-none">
+            <span class="text-[11px] font-medium text-slate-400 whitespace-nowrap"><i class="fa-solid fa-sort mr-1 text-green-400"></i>Sort:</span>
+            <select id="sort-select" onchange="renderToplist()" class="bg-brand-black border border-green-500/30 text-xs text-green-300 font-semibold rounded-lg px-3 py-2 focus:outline-none">
               <option value="stars">⭐ Meine Sterne</option>
               <option value="default">📌 Standard</option>
               <option value="newest">⚡ Neueste</option>
@@ -182,26 +183,29 @@
       </div>
 
       <div class="flex flex-wrap gap-1.5 py-1">
-        <button onclick="setCategory('all')" class="cat-tab glossy-button active px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-cyan-400 bg-cyan-500/20 text-cyan-300 shadow-[0_0_10px_rgba(0,240,255,0.2)]" data-cat="all">
+        <button onclick="setCategory('all')" class="cat-tab glossy-button active px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-green-400 bg-green-500/20 text-green-300 shadow-[0_0_10px_rgba(34, 197, 94,0.2)]" data-cat="all">
           <i class="fa-solid fa-globe mr-1.5"></i> Alle
         </button>
         <button onclick="setCategory('plugin.video')" class="cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white" data-cat="plugin.video">
           <i class="fa-solid fa-play-circle mr-1.5 text-blue-400"></i> Video Addons
         </button>
         <button onclick="setCategory('script')" class="cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white" data-cat="script">
-          <i class="fa-solid fa-code mr-1.5 text-cyan-400"></i> Scripte
+          <i class="fa-solid fa-code mr-1.5 text-green-400"></i> Scripte
         </button>
         <button onclick="setCategory('service')" class="cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white" data-cat="service">
-          <i class="fa-solid fa-gears mr-1.5 text-purple-400"></i> Services
+          <i class="fa-solid fa-gears mr-1.5 text-red-400"></i> Services
         </button>
         <button onclick="setCategory('repository')" class="cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white" data-cat="repository">
-          <i class="fa-solid fa-box-archive mr-1.5 text-amber-400"></i> Repositories
+          <i class="fa-solid fa-box-archive mr-1.5 text-orange-400"></i> Repositories
         </button>
         <button onclick="setCategory('android')" class="cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white" data-cat="android">
-          <i class="fa-brands fa-android mr-1.5 text-emerald-400"></i> Android APKs
+          <i class="fa-brands fa-android mr-1.5 text-green-400"></i> Android APKs
         </button>
         <button onclick="setCategory('web')" class="cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white" data-cat="web">
-          <i class="fa-solid fa-globe mr-1.5 text-cyan-400"></i> Web Links
+          <i class="fa-solid fa-globe mr-1.5 text-orange-400"></i> Web Links
+        </button>
+        <button onclick="setCategory('music')" class="cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white" data-cat="music">
+          <i class="fa-solid fa-music mr-1.5 text-red-400"></i> Musik
         </button>
       </div>
 
@@ -211,16 +215,16 @@
       <div id="spotlight-container" class="mb-4"></div>
       <div id="toplist-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
 
-      <div id="empty-state" class="hidden text-center py-16 neon-card rounded-xl border border-cyan-500/20">
-        <i class="fa-solid fa-ghost text-5xl text-cyan-500/30 mb-3 animate-bounce"></i>
+      <div id="empty-state" class="hidden text-center py-16 neon-card rounded-xl border border-green-500/20">
+        <i class="fa-solid fa-ghost text-5xl text-green-500/30 mb-3 animate-bounce"></i>
         <h3 class="text-base font-bold text-white">Keine Einträge gefunden</h3>
         <p class="text-slate-400 text-xs mt-1">Versuche andere Suchbegriffe oder Kategorien.</p>
       </div>
     </main>
 
-    <footer class="border-t border-cyan-500/20 bg-brand-dark/90 py-4 text-center text-[11px] text-slate-400 w-full">
+    <footer class="border-t border-green-500/20 bg-brand-dark/90 py-4 text-center text-[11px] text-slate-400 w-full">
       <div class="w-full px-4 flex items-center justify-center space-x-2">
-        <i class="fa-solid fa-shield-halved text-cyan-400"></i>
+        <i class="fa-solid fa-shield-halved text-green-400"></i>
         <span class="font-display tracking-widest text-white">IT('s) Possible</span>
         <span>&copy; 2026</span>
       </div>
@@ -229,8 +233,8 @@
   </div>
 
   <div id="modal-detail" class="fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center p-3 hidden">
-    <div class="neon-card glossy-reflection max-w-lg w-full rounded-xl border border-cyan-400/50 p-5 max-h-[90vh] overflow-y-auto relative">
-      <button onclick="closeDetailModal()" class="absolute right-3 top-3 text-slate-400 hover:text-white bg-brand-black/60 p-1.5 rounded-full border border-cyan-500/30 z-20">
+    <div class="neon-card glossy-reflection max-w-lg w-full rounded-xl border border-green-400/50 p-5 max-h-[90vh] overflow-y-auto relative">
+      <button onclick="closeDetailModal()" class="absolute right-3 top-3 text-slate-400 hover:text-white bg-brand-black/60 p-1.5 rounded-full border border-green-500/30 z-20">
         <i class="fa-solid fa-xmark text-sm"></i>
       </button>
       <div id="detail-content"></div>
@@ -239,8 +243,8 @@
 
   <div id="modal-trailer" class="fixed inset-0 bg-black z-[70] flex flex-col items-center justify-center hidden">
     <div class="absolute top-4 right-4 z-80 flex items-center gap-3">
-      <span id="trailer-title" class="text-xs sm:text-sm font-bold text-cyan-300 hidden sm:inline"></span>
-      <button onclick="closeTrailerModal()" class="text-white bg-brand-black/80 hover:bg-red-600 px-4 py-2 rounded-full border border-cyan-500/50 text-sm font-bold flex items-center gap-2 transition-all">
+      <span id="trailer-title" class="text-xs sm:text-sm font-bold text-green-300 hidden sm:inline"></span>
+      <button onclick="closeTrailerModal()" class="text-white bg-brand-black/80 hover:bg-red-600 px-4 py-2 rounded-full border border-green-500/50 text-sm font-bold flex items-center gap-2 transition-all">
         <i class="fa-solid fa-xmark text-lg"></i> Schließen
       </button>
     </div>
@@ -253,27 +257,27 @@
   </div>
 
   <div id="modal-lightbox" class="fixed inset-0 bg-black/95 backdrop-blur-lg z-[60] flex items-center justify-center p-3 hidden" onclick="closeLightbox()">
-    <button onclick="closeLightbox()" class="absolute right-4 top-4 text-slate-300 hover:text-white bg-brand-black/80 p-2.5 rounded-full border border-cyan-500/50 z-70">
+    <button onclick="closeLightbox()" class="absolute right-4 top-4 text-slate-300 hover:text-white bg-brand-black/80 p-2.5 rounded-full border border-green-500/50 z-70">
       <i class="fa-solid fa-xmark text-lg"></i>
     </button>
-    <img id="lightbox-img" src="" alt="Vollbild" class="max-w-full max-h-[90vh] object-contain rounded-lg border border-cyan-400/50 shadow-[0_0_30px_rgba(0,240,255,0.3)]" onclick="event.stopPropagation()" />
+    <img id="lightbox-img" src="" alt="Vollbild" class="max-w-full max-h-[90vh] object-contain rounded-lg border border-green-400/50 shadow-[0_0_30px_rgba(34, 197, 94,0.3)]" onclick="event.stopPropagation()" />
   </div>
 
   <div id="modal-download" class="fixed inset-0 bg-black/85 backdrop-blur-md z-50 flex items-center justify-center p-3 hidden">
-    <div class="neon-card glossy-reflection max-w-sm w-full rounded-xl border border-cyan-400/60 p-5 text-center">
-      <div class="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-400 text-cyan-300 flex items-center justify-center mx-auto mb-3 text-xl shadow-[0_0_15px_rgba(0,240,255,0.4)]">
+    <div class="neon-card glossy-reflection max-w-sm w-full rounded-xl border border-green-400/60 p-5 text-center">
+      <div class="w-12 h-12 rounded-xl bg-green-500/20 border border-green-400 text-green-300 flex items-center justify-center mx-auto mb-3 text-xl shadow-[0_0_15px_rgba(34, 197, 94,0.4)]">
         <i class="fa-solid fa-cloud-arrow-down animate-bounce"></i>
       </div>
       <h3 class="text-sm font-bold text-white mb-1" id="dl-title">Download wird vorbereitet</h3>
       <p class="text-[11px] text-slate-400 mb-3" id="dl-file-info">Mirror Direct Link</p>
       
-      <div class="bg-brand-black p-3 rounded-lg border border-cyan-500/30 mb-4">
+      <div class="bg-brand-black p-3 rounded-lg border border-green-500/30 mb-4">
         <span class="text-[10px] text-slate-400 uppercase tracking-widest block mb-0.5">Ready in:</span>
-        <div id="dl-countdown" class="text-2xl font-display font-black text-cyan-400">3</div>
+        <div id="dl-countdown" class="text-2xl font-display font-black text-green-400">3</div>
       </div>
 
       <div class="space-y-2">
-        <a id="dl-direct-btn" href="#" target="_blank" class="glossy-button block w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-2.5 rounded-lg border border-emerald-300/40 text-xs hidden">
+        <a id="dl-direct-btn" href="#" target="_blank" class="glossy-button block w-full bg-gradient-to-r from-green-500 to-green-600 text-white font-bold py-2.5 rounded-lg border border-green-300/40 text-xs hidden">
           <i class="fa-solid fa-download mr-1.5"></i> Jetzt Herunterladen
         </a>
         <button onclick="closeDlModal()" class="w-full py-1.5 bg-slate-800 text-slate-300 text-xs rounded-lg hover:bg-slate-700">Schließen</button>
@@ -281,9 +285,34 @@
     </div>
   </div>
 
+  <div id="modal-music" class="fixed inset-0 bg-black/85 backdrop-blur-md z-[65] flex items-center justify-center p-3 hidden">
+    <div class="neon-card glossy-reflection max-w-md w-full rounded-xl border border-green-400/60 p-5 max-h-[90vh] overflow-y-auto relative">
+      <button onclick="closeMusicModal()" class="absolute right-3 top-3 text-slate-400 hover:text-white bg-brand-black/60 p-1.5 rounded-full border border-green-500/30 z-20">
+        <i class="fa-solid fa-xmark text-sm"></i>
+      </button>
+      <div class="flex items-center gap-3 mb-3 pr-8">
+        <div class="w-11 h-11 rounded-xl bg-red-500/20 border border-red-400 text-red-300 flex items-center justify-center text-lg flex-shrink-0">
+          <i class="fa-solid fa-music"></i>
+        </div>
+        <div class="min-w-0">
+          <h3 id="music-title" class="text-sm font-bold text-white truncate"></h3>
+          <p id="music-now" class="text-[11px] text-green-300 truncate"></p>
+        </div>
+      </div>
+      <audio id="music-player" controls preload="none" class="w-full mb-3" onended="playTrack(musicIndex + 1)"></audio>
+      <div id="music-list" class="space-y-1.5"></div>
+    </div>
+  </div>
+
   <div id="toast-container" class="fixed bottom-4 right-4 z-50 space-y-2 pointer-events-none"></div>
 
   <script>
+    const TEAM_NAME = "IT('s) Possible";
+
+    function esc(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
     function cleanKodiTags(text) {
       if (!text) return '';
       return text.replace(/\[\/?COLOR[^\]]*\]/gi, '').trim();
@@ -291,7 +320,63 @@
 
     const MANUAL_PROJECTS = [
       {
-        id: 'proj-deezer' + Date.now(),
+        id: 'proj-kodme',
+        title: TEAM_NAME + ' – Kodi für Android',
+        developer: TEAM_NAME,
+        version: '2026.12.10',
+        date: '2026-12-10',
+        image: 'https://raw.githubusercontent.com/Chrisophy/kodi-media/main/preview/kodi-media.png',
+        desc: 'Eine deutsche Kodi-Version mit eigenem Namen, eigenen Bildern und den Addons aus unserem Team. Jeder kann sich seine eigene APK in der Cloud bauen lassen, ganz ohne Technik-Wissen und ohne Token.',
+        downloads: 0,
+        kodiUrl: '',
+        apkUrl: '',
+        htmlUrl: 'https://chrisophy.github.io/kodi-media',
+        trailerUrl: '',
+        tags: ['Android', 'Kodi', 'Builds', 'Addons', 'Fork']
+      },    
+      {
+        id: 'proj-musik',
+        title: TEAM_NAME + ' – Musik',
+        developer: TEAM_NAME,
+        version: '6 Songs',
+        date: '2026-12-10',
+        image: '',
+        desc: 'Unsere eigenen Songs von ' + TEAM_NAME + ' zum Anhören und Herunterladen als MP3.',
+        downloads: 0,
+        kodiUrl: '',
+        apkUrl: '',
+        htmlUrl: '',
+        trailerUrl: '',
+        tags: ['Musik', 'MP3', 'Songs'],
+        tracks: [
+          {
+                    "title": "Mach dein eigenes Licht",
+                    "url": "https://raw.githubusercontent.com/Chrisophy/musik/main/mp3/01.%20IT%28%E2%80%98s%29%20Possible%20-%20Mach%20dein%20eigenes%20Licht.mp3"
+          },
+          {
+                    "title": "Mach dein eigenes Licht (Remix)",
+                    "url": "https://raw.githubusercontent.com/Chrisophy/musik/main/mp3/02.%20IT%28%27s%29%20Possible%20-%20Mach%20dein%20eigenes%20Licht%20%28Remix%29.mp3"
+          },
+          {
+                    "title": "Dein Skin",
+                    "url": "https://raw.githubusercontent.com/Chrisophy/musik/main/mp3/03.%20IT%28%27s%29%20Possible%20-%20Dein%20Skin.mp3"
+          },
+          {
+                    "title": "Tournee la cl",
+                    "url": "https://raw.githubusercontent.com/Chrisophy/musik/main/mp3/04.%20IT%28%27s%29%20Possible%20-%20Tournee%20la%20cl.mp3"
+          },
+          {
+                    "title": "Das Team",
+                    "url": "https://raw.githubusercontent.com/Chrisophy/musik/main/mp3/05.%20IT%28%27s%29%20Possible%20-%20Das%20Team.mp3"
+          },
+          {
+                    "title": "Mein Code",
+                    "url": "https://raw.githubusercontent.com/Chrisophy/musik/main/mp3/06.%20IT%28%27s%29%20Possible%20-%20Mein%20Code.mp3"
+          }
+]
+      },
+      {
+        id: 'proj-deezer',
         title: 'Deezer Visual',
         developer: 'mr-evil1',
         version: '2026.11.13.4',
@@ -309,7 +394,7 @@
         tags: ['Musik', 'App']
       },
       {
-        id: 'proj-buildbauer' + Date.now(),
+        id: 'proj-buildbauer',
         title: 'Buildbauer',
         developer: 'mr-evil1',
         version: '2026.11.11',
@@ -327,7 +412,7 @@
         tags: ['Kodi', 'Build', 'Wizard', 'Anleitung', 'Addon']
       },    
       {
-        id: 'proj-kmr' + Date.now(),
+        id: 'proj-kmr',
         title: 'Kodi Media Repository',
         developer: 'mr-evil1',
         version: '2026',
@@ -392,7 +477,7 @@
         tags: ['Kodi', 'Skin', 'Addon', 'Design']
       },
       {
-        id: 'proj-' + Date.now(),
+        id: 'proj-news',
         title: 'Nachrichten rundum Düsseldorf',
         developer: 'zusatzmetall',
         version: '2026.12.05',
@@ -665,7 +750,7 @@
       currentCategory = cat;
       document.querySelectorAll('.cat-tab').forEach(tab => {
         if (tab.dataset.cat === cat) {
-          tab.className = 'cat-tab glossy-button active px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-cyan-400 bg-cyan-500/20 text-cyan-300 shadow-[0_0_10px_rgba(0,240,255,0.2)]';
+          tab.className = 'cat-tab glossy-button active px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-green-400 bg-green-500/20 text-green-300 shadow-[0_0_10px_rgba(34, 197, 94,0.2)]';
         } else {
           tab.className = 'cat-tab glossy-button px-3.5 py-2 rounded-lg text-xs font-bold whitespace-nowrap border border-slate-800 bg-brand-card/90 text-slate-300 hover:text-white';
         }
@@ -689,6 +774,7 @@
       if (cat === 'service' && (id.startsWith('service.') || id.startsWith('plugin.program'))) return true;
       if (cat === 'repository' && id.startsWith('repository.')) return true;
       if (cat === 'android' && item.apkUrl && item.apkUrl.trim() !== '') return true;
+      if (cat === 'music' && ((item.tracks && item.tracks.length) || (item.tags && item.tags.includes('Musik')))) return true;
       if (cat === 'web' && (item.htmlUrl && item.htmlUrl.trim() !== '' || (item.extraLinks && item.extraLinks.length > 0))) return true;
       return false;
     }
@@ -756,44 +842,45 @@
         const topItem = filtered[0];
 
         spotlight.innerHTML = `
-          <div class="neon-card glossy-reflection rounded-xl p-4 border border-cyan-400 bg-gradient-to-r from-brand-card via-brand-gloss to-brand-card relative overflow-hidden shadow-[0_0_20px_rgba(0,240,255,0.2)]">
+          <div class="neon-card glossy-reflection rounded-xl p-4 border border-green-400 bg-gradient-to-r from-brand-card via-brand-gloss to-brand-card relative overflow-hidden shadow-[0_0_20px_rgba(34, 197, 94,0.2)]">
             <div class="flex flex-col sm:flex-row items-center gap-4">
-              <div class="w-full sm:w-1/3 h-32 rounded-lg overflow-hidden border border-cyan-500/40 relative flex items-center justify-center bg-brand-black cursor-pointer group" onclick="openLightbox('${topItem.image}', '${topItem.title}')">
+              <div class="w-full sm:w-1/3 h-32 rounded-lg overflow-hidden border border-green-500/40 relative flex items-center justify-center bg-brand-black cursor-pointer group" onclick="openLightbox('${topItem.id}')">
                 <div class="absolute top-2.5 left-2.5 z-20">
-                  <span class="px-2 py-0.5 rounded text-[11px] font-display tracking-wider border shadow bg-gradient-to-r from-amber-400 to-yellow-500 text-black font-black border-yellow-300 shadow-[0_0_8px_rgba(234,179,8,0.4)]">👑 #1 TOP</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-display tracking-wider border shadow bg-gradient-to-r from-orange-400 to-orange-500 text-black font-black border-orange-300 shadow-[0_0_8px_rgba(249,115,22,0.4)]">👑 #1 TOP</span>
                 </div>
                 ${generateThumbnailHTML(topItem)}
-                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-cyan-300 text-xs font-bold gap-1">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-green-300 text-xs font-bold gap-1">
                   <i class="fa-solid fa-expand"></i> Vergrößern
                 </div>
               </div>
               <div class="w-full sm:w-2/3 flex flex-col justify-between space-y-2">
                 <div>
                   <div class="flex items-center gap-2 mb-0.5">
-                    <span class="text-[11px] text-cyan-300 font-semibold"><i class="fa-solid fa-code-merge mr-1"></i>Dev: ${topItem.developer || 'IT(\'s) Possible'}</span>
+                    <span class="text-[11px] text-green-300 font-semibold"><i class="fa-solid fa-code-merge mr-1"></i>Dev: ${esc(topItem.developer || TEAM_NAME)}</span>
                   </div>
-                  <h3 class="text-base sm:text-lg font-bold text-white">${topItem.title}</h3>
-                  <p class="text-slate-300 text-xs mt-1 line-clamp-2">${topItem.desc}</p>
+                  <h3 class="text-base sm:text-lg font-bold text-white">${esc(topItem.title)}</h3>
+                  <p class="text-slate-300 text-xs mt-1 line-clamp-2">${esc(topItem.desc)}</p>
                 </div>
 
                 <div class="flex items-center gap-2 py-0.5">
                   <span class="text-[11px] text-slate-400">Sterne:</span>
-                  <div class="flex items-center bg-brand-black/80 border border-cyan-500/30 rounded-lg px-2 py-0.5 gap-2">
-                    <button onclick="changeStars('${topItem.id}', -1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 flex items-center justify-center text-xs font-bold">-</button>
-                    <span class="text-amber-400 font-bold text-xs"><i class="fa-solid fa-star mr-1"></i>${topItem.userStars}</span>
-                    <button onclick="changeStars('${topItem.id}', 1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 flex items-center justify-center text-xs font-bold">+</button>
+                  <div class="flex items-center bg-brand-black/80 border border-green-500/30 rounded-lg px-2 py-0.5 gap-2">
+                    <button onclick="changeStars('${topItem.id}', -1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-green-300 flex items-center justify-center text-xs font-bold">-</button>
+                    <span class="text-orange-400 font-bold text-xs"><i class="fa-solid fa-star mr-1"></i>${topItem.userStars}</span>
+                    <button onclick="changeStars('${topItem.id}', 1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-green-300 flex items-center justify-center text-xs font-bold">+</button>
                   </div>
                 </div>
 
-                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-cyan-500/20">
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-green-500/20">
                   <div class="text-[11px] text-slate-400">
-                    <span><i class="fa-solid fa-download text-emerald-400 mr-1"></i><strong class="text-white">${topItem.downloads}</strong> DLs</span>
+                    <span><i class="fa-solid fa-download text-green-400 mr-1"></i><strong class="text-white">${topItem.downloads}</strong> DLs</span>
                   </div>
                   <div class="flex flex-wrap items-center gap-1.5">
-                    ${topItem.trailerUrl ? `<button onclick="openTrailerModal('${topItem.trailerUrl}', '${topItem.title}')" class="glossy-button px-2.5 py-1.5 bg-purple-600 hover:bg-purple-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-solid fa-play"></i> Trailer</button>` : ''}
-                    ${topItem.kodiUrl ? `<button onclick="triggerDownload('${topItem.id}', '${topItem.kodiUrl}', 'Kodi ZIP')" class="glossy-button px-2.5 py-1.5 bg-blue-600 hover:bg-blue-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-solid fa-cube"></i> Kodi</button>` : ''}
-                    ${topItem.apkUrl ? `<button onclick="triggerDownload('${topItem.id}', '${topItem.apkUrl}', 'Android APK')" class="glossy-button px-2.5 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-brands fa-android"></i> APK</button>` : ''}
-                    ${topItem.htmlUrl ? `<a href="${topItem.htmlUrl}" target="_blank" onclick="trackClick('${topItem.id}')" class="glossy-button px-2.5 py-1.5 bg-cyan-600 hover:bg-cyan-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-solid fa-globe"></i> Web</a>` : ''}
+                    ${topItem.trailerUrl ? `<button onclick="openTrailerModal('${topItem.id}')" class="glossy-button px-2.5 py-1.5 bg-red-600 hover:bg-red-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-solid fa-play"></i> Trailer</button>` : ''}
+                    ${topItem.tracks ? `<button onclick="openMusicModal('${topItem.id}')" class="glossy-button px-2.5 py-1.5 bg-red-600 hover:bg-red-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-solid fa-music"></i> Anhören</button>` : ''}
+                    ${topItem.kodiUrl ? `<button onclick="triggerDownload('${topItem.id}', 'kodi')" class="glossy-button px-2.5 py-1.5 bg-blue-600 hover:bg-blue-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-solid fa-cube"></i> Kodi</button>` : ''}
+                    ${topItem.apkUrl ? `<button onclick="triggerDownload('${topItem.id}', 'apk')" class="glossy-button px-2.5 py-1.5 bg-green-600 hover:bg-green-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-brands fa-android"></i> APK</button>` : ''}
+                    ${topItem.htmlUrl ? `<a href="${topItem.htmlUrl}" target="_blank" onclick="trackClick('${topItem.id}')" class="glossy-button px-2.5 py-1.5 bg-orange-600 hover:bg-orange-500 text-white text-[11px] font-bold rounded-lg flex items-center gap-1"><i class="fa-solid fa-globe"></i> Web</a>` : ''}
                     <button onclick="openDetailModal('${topItem.id}')" class="px-2 py-1.5 bg-slate-800 text-slate-300 text-[11px] font-bold rounded-lg">Details</button>
                   </div>
                 </div>
@@ -814,57 +901,59 @@
 
         return `
           <div class="neon-card glossy-reflection rounded-xl flex flex-col justify-between overflow-hidden relative group">
-            <div class="w-full h-32 bg-brand-black relative overflow-hidden flex items-center justify-center cursor-pointer border-b border-cyan-500/20 group" onclick="openLightbox('${item.image}', '${item.title}')">
+            <div class="w-full h-32 bg-brand-black relative overflow-hidden flex items-center justify-center cursor-pointer border-b border-green-500/20 group" onclick="openLightbox('${item.id}')">
               <div class="absolute top-2.5 left-2.5 z-20">
                 <span class="px-2 py-0.5 rounded text-[11px] font-display tracking-wider border shadow ${rankBadgeClass}">${rankLabel}</span>
               </div>
               ${generateThumbnailHTML(item)}
-              <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-cyan-300 text-xs font-bold gap-1.5 z-10">
+              <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-green-300 text-xs font-bold gap-1.5 z-10">
                 <i class="fa-solid fa-expand"></i> Vergrößern
               </div>
               <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent opacity-90 pointer-events-none"></div>
               <div class="absolute bottom-1.5 left-2.5 flex gap-1 z-10">
-                ${item.trailerUrl ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-purple-950/90 text-purple-300 border border-purple-500/30"><i class="fa-solid fa-film mr-0.5"></i> Trailer</span>' : ''}
+                ${item.trailerUrl ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-red-950/90 text-red-300 border border-red-500/30"><i class="fa-solid fa-film mr-0.5"></i> Trailer</span>' : ''}
+                ${item.tracks ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-red-950/90 text-red-300 border border-red-500/30"><i class="fa-solid fa-music mr-0.5"></i> Musik</span>' : ''}
                 ${item.kodiUrl ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-blue-950/90 text-blue-300 border border-blue-500/30">Kodi</span>' : ''}
-                ${item.apkUrl ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-emerald-950/90 text-emerald-300 border border-emerald-500/30">APK</span>' : ''}
-                ${item.htmlUrl || (item.extraLinks && item.extraLinks.length > 0) ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-cyan-950/90 text-cyan-300 border border-cyan-500/30">Web</span>' : ''}
+                ${item.apkUrl ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-green-950/90 text-green-300 border border-green-500/30">APK</span>' : ''}
+                ${item.htmlUrl || (item.extraLinks && item.extraLinks.length > 0) ? '<span class="px-1.5 py-0.5 rounded text-[9px] font-bold bg-orange-950/90 text-orange-300 border border-orange-500/30">Web</span>' : ''}
               </div>
             </div>
 
             <div class="p-3.5 flex-1 flex flex-col justify-between">
               <div>
-                <div class="flex items-center justify-between text-[11px] text-cyan-400 font-medium mb-1">
-                  <span class="truncate pr-2"><i class="fa-solid fa-code-merge mr-1 text-[10px]"></i>${item.developer || 'IT(\'s) Possible'}</span>
+                <div class="flex items-center justify-between text-[11px] text-green-400 font-medium mb-1">
+                  <span class="truncate pr-2"><i class="fa-solid fa-code-merge mr-1 text-[10px]"></i>${esc(item.developer || TEAM_NAME)}</span>
                   <span class="whitespace-nowrap text-slate-400">${item.version || ''}</span>
                 </div>
-                <h4 class="text-sm font-bold text-white group-hover:text-cyan-300 transition-colors cursor-pointer line-clamp-1" onclick="openDetailModal('${item.id}')">
-                  ${item.title}
+                <h4 class="text-sm font-bold text-white group-hover:text-green-300 transition-colors cursor-pointer line-clamp-1" onclick="openDetailModal('${item.id}')">
+                  ${esc(item.title)}
                 </h4>
-                <p class="text-[11px] text-slate-300 mt-1 line-clamp-2 leading-relaxed">${item.desc}</p>
+                <p class="text-[11px] text-slate-300 mt-1 line-clamp-2 leading-relaxed">${esc(item.desc)}</p>
                 
-                <div class="flex items-center justify-between mt-2.5 py-1 bg-brand-black/50 px-2.5 rounded-lg border border-cyan-500/20">
+                <div class="flex items-center justify-between mt-2.5 py-1 bg-brand-black/50 px-2.5 rounded-lg border border-green-500/20">
                   <span class="text-[10px] text-slate-400">Sterne:</span>
                   <div class="flex items-center gap-1.5">
-                    <button onclick="changeStars('${item.id}', -1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 flex items-center justify-center text-xs font-bold">-</button>
-                    <span class="text-amber-400 font-bold text-xs"><i class="fa-solid fa-star mr-1"></i>${item.userStars}</span>
-                    <button onclick="changeStars('${item.id}', 1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-cyan-300 flex items-center justify-center text-xs font-bold">+</button>
+                    <button onclick="changeStars('${item.id}', -1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-green-300 flex items-center justify-center text-xs font-bold">-</button>
+                    <span class="text-orange-400 font-bold text-xs"><i class="fa-solid fa-star mr-1"></i>${item.userStars}</span>
+                    <button onclick="changeStars('${item.id}', 1)" class="w-5 h-5 rounded bg-slate-800 hover:bg-slate-700 text-green-300 flex items-center justify-center text-xs font-bold">+</button>
                   </div>
                 </div>
 
                 ${item.tags && item.tags.length > 0 ? `
                   <div class="flex flex-wrap gap-1 mt-2">
-                    ${item.tags.map(t => `<span class="text-[9px] px-1.5 py-0.5 rounded bg-blue-950/60 text-slate-300 border border-blue-800/40">#${t}</span>`).join('')}
+                    ${item.tags.map(t => `<span class="text-[9px] px-1.5 py-0.5 rounded bg-white/5 text-slate-300 border border-white/10">#${esc(t)}</span>`).join('')}
                   </div>
                 ` : ''}
               </div>
 
-              <div class="pt-3 mt-3 border-t border-cyan-500/15 flex items-center justify-between gap-1">
-                <span class="text-[10px] text-slate-400"><i class="fa-solid fa-download text-emerald-400 mr-1"></i>${item.downloads}</span>
+              <div class="pt-3 mt-3 border-t border-green-500/15 flex items-center justify-between gap-1">
+                <span class="text-[10px] text-slate-400"><i class="fa-solid fa-download text-green-400 mr-1"></i>${item.downloads}</span>
                 <div class="flex items-center space-x-1">
-                  ${item.trailerUrl ? `<button onclick="openTrailerModal('${item.trailerUrl}', '${item.title}')" title="Trailer abspielen" class="glossy-button p-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white text-xs"><i class="fa-solid fa-play"></i></button>` : ''}
-                  ${item.kodiUrl ? `<button onclick="triggerDownload('${item.id}', '${item.kodiUrl}', 'Kodi ZIP')" title="Kodi Addon" class="glossy-button p-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs"><i class="fa-solid fa-cube"></i></button>` : ''}
-                  ${item.apkUrl ? `<button onclick="triggerDownload('${item.id}', '${item.apkUrl}', 'Android APK')" title="Android APK" class="glossy-button p-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs"><i class="fa-brands fa-android"></i></button>` : ''}
-                  ${item.htmlUrl ? `<a href="${item.htmlUrl}" target="_blank" onclick="trackClick('${item.id}')" title="Web Version" class="glossy-button p-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-xs"><i class="fa-solid fa-globe"></i></a>` : ''}
+                  ${item.trailerUrl ? `<button onclick="openTrailerModal('${item.id}')" title="Trailer abspielen" class="glossy-button p-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white text-xs"><i class="fa-solid fa-play"></i></button>` : ''}
+                  ${item.tracks ? `<button onclick="openMusicModal('${item.id}')" title="Musik abspielen" class="glossy-button p-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white text-xs"><i class="fa-solid fa-music"></i></button>` : ''}
+                  ${item.kodiUrl ? `<button onclick="triggerDownload('${item.id}', 'kodi')" title="Kodi Addon" class="glossy-button p-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs"><i class="fa-solid fa-cube"></i></button>` : ''}
+                  ${item.apkUrl ? `<button onclick="triggerDownload('${item.id}', 'apk')" title="Android APK" class="glossy-button p-1.5 rounded-lg bg-green-600 hover:bg-green-500 text-white text-xs"><i class="fa-brands fa-android"></i></button>` : ''}
+                  ${item.htmlUrl ? `<a href="${item.htmlUrl}" target="_blank" onclick="trackClick('${item.id}')" title="Web Version" class="glossy-button p-1.5 rounded-lg bg-orange-600 hover:bg-orange-500 text-white text-xs"><i class="fa-solid fa-globe"></i></a>` : ''}
                   <button onclick="openDetailModal('${item.id}')" title="Details" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs"><i class="fa-solid fa-eye"></i></button>
                 </div>
               </div>
@@ -908,29 +997,31 @@
       window[chainId] = sources;
       window[chainId + '_idx'] = 0;
 
-      return `<img src="${sources[0]}" alt="${item.title}" class="w-full h-full object-contain p-1" onerror="
+      return `<img src="${sources[0]}" alt="${esc(item.title)}" class="w-full h-full object-contain p-1" onerror="
         window['${chainId}_idx']++;
         if(window['${chainId}_idx'] < window['${chainId}'].length) {
           this.src = window['${chainId}'][window['${chainId}_idx']];
         } else {
           this.onerror = null;
-          this.src = 'https://placehold.co/600x400/0b1329/00f0ff?text=KODI+ADDON';
+          this.src = 'https://placehold.co/600x400/0d0d0d/22c55e?text=KODI+ADDON';
         }
       " />`;
     }
 
     function getFallbackPlaceholder(item) {
       return `
-        <div class="w-full h-full bg-gradient-to-br from-blue-900 to-indigo-950 flex flex-col items-center justify-center p-3">
-          <div class="w-12 h-12 rounded-xl bg-brand-black/60 border border-cyan-500/40 flex items-center justify-center mb-1">
-            <i class="fa-solid fa-cubes text-2xl text-cyan-400"></i>
+        <div class="w-full h-full bg-gradient-to-br from-neutral-900 to-black flex flex-col items-center justify-center p-3">
+          <div class="w-12 h-12 rounded-xl bg-brand-black/60 border border-green-500/40 flex items-center justify-center mb-1">
+            <i class="fa-solid ${item.tracks ? 'fa-music' : 'fa-cubes'} text-2xl text-green-400"></i>
           </div>
-          <span class="font-display text-[10px] font-bold tracking-widest text-slate-300 opacity-80 uppercase">${item.title}</span>
+          <span class="font-display text-[10px] font-bold tracking-widest text-slate-300 opacity-80 uppercase">${esc(item.title)}</span>
         </div>
       `;
     }
 
-    function openLightbox(imgUrl, title) {
+    function openLightbox(id) {
+      const item = projects.find(p => p.id === id);
+      const imgUrl = item ? item.image : '';
       if (!imgUrl || imgUrl.trim() === '') return;
       document.getElementById('lightbox-img').src = imgUrl;
       document.getElementById('modal-lightbox').classList.remove('hidden');
@@ -940,10 +1031,13 @@
       document.getElementById('modal-lightbox').classList.add('hidden');
     }
 
-    function openTrailerModal(url, title) {
+    function openTrailerModal(id) {
+      const item = projects.find(p => p.id === id);
+      if (!item || !item.trailerUrl) return;
+      const url = item.trailerUrl, title = item.title;
       const player = document.getElementById('trailer-video-player');
       const source = document.getElementById('trailer-video-source');
-      document.getElementById('trailer-title').innerHTML = `<i class="fa-solid fa-film text-purple-400"></i> Trailer: ${title}`;
+      document.getElementById('trailer-title').innerHTML = `<i class="fa-solid fa-film text-red-400"></i> Trailer: ${esc(title)}`;
       source.src = url;
       player.load();
       document.getElementById('modal-trailer').classList.remove('hidden');
@@ -976,8 +1070,10 @@
     }
 
     let dlInterval = null;
-    function triggerDownload(id, url, label) {
+    function triggerDownload(id, type) {
       const item = projects.find(p => p.id === id);
+      const url = item ? (type === 'kodi' ? item.kodiUrl : item.apkUrl) : '';
+      const label = type === 'kodi' ? 'Kodi ZIP' : 'Android APK';
       if (!item || !url) return;
       
       incrementDownload(id);
@@ -1016,12 +1112,12 @@
       let extraLinksHTML = '';
       if (item.extraLinks && item.extraLinks.length > 0) {
         extraLinksHTML = `
-          <div class="pt-3 border-t border-cyan-500/20">
-            <span class="text-[10px] text-cyan-300 uppercase tracking-wider block mb-2 font-bold"><i class="fa-solid fa-link mr-1"></i> Zusätzliche Gadgets & Scraper Repos:</span>
+          <div class="pt-3 border-t border-green-500/20">
+            <span class="text-[10px] text-green-300 uppercase tracking-wider block mb-2 font-bold"><i class="fa-solid fa-link mr-1"></i> Zusätzliche Gadgets & Scraper Repos:</span>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
               ${item.extraLinks.map(link => `
-                <a href="${link.url}" target="_blank" onclick="trackClick('${item.id}')" class="glossy-button flex items-center space-x-2 p-2 rounded-lg bg-brand-black border border-cyan-500/30 text-xs text-slate-200 hover:text-cyan-300 hover:border-cyan-400">
-                  <i class="fa-solid ${link.icon || 'fa-external-link-alt'} text-cyan-400"></i>
+                <a href="${link.url}" target="_blank" onclick="trackClick('${item.id}')" class="glossy-button flex items-center space-x-2 p-2 rounded-lg bg-brand-black border border-green-500/30 text-xs text-slate-200 hover:text-green-300 hover:border-green-400">
+                  <i class="fa-solid ${link.icon || 'fa-external-link-alt'} text-green-400"></i>
                   <span class="truncate">${link.label}</span>
                 </a>
               `).join('')}
@@ -1032,35 +1128,36 @@
 
       document.getElementById('detail-content').innerHTML = `
         <div class="space-y-3">
-          <div class="w-full h-44 rounded-lg overflow-hidden border border-cyan-500/30 relative flex items-center justify-center bg-brand-black cursor-pointer group" onclick="openLightbox('${item.image}', '${item.title}')">
+          <div class="w-full h-44 rounded-lg overflow-hidden border border-green-500/30 relative flex items-center justify-center bg-brand-black cursor-pointer group" onclick="openLightbox('${item.id}')">
             ${generateThumbnailHTML(item)}
-            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-cyan-300 text-xs font-bold gap-1.5 z-10">
+            <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-green-300 text-xs font-bold gap-1.5 z-10">
               <i class="fa-solid fa-expand"></i> Im Vollbild anzeigen
             </div>
           </div>
-          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-cyan-500/20 pb-2.5">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-green-500/20 pb-2.5">
             <div>
-              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-400/40">Entwickler: ${item.developer || 'IT(\'s) Possible'}</span>
-              <h2 class="text-base sm:text-lg font-bold text-white mt-1">${item.title}</h2>
+              <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-green-500/20 text-green-300 border border-green-400/40">Entwickler: ${esc(item.developer || TEAM_NAME)}</span>
+              <h2 class="text-base sm:text-lg font-bold text-white mt-1">${esc(item.title)}</h2>
             </div>
             <div class="text-right text-[11px] text-slate-400">
               <div>Version: <strong class="text-white">${item.version || 'v1.0'}</strong></div>
               <div>Datum: <strong class="text-white">${item.date || '2026'}</strong></div>
             </div>
           </div>
-          <p class="text-xs text-slate-200 leading-relaxed bg-brand-black/60 p-3 rounded-xl border border-cyan-500/20">${item.desc}</p>
+          <p class="text-xs text-slate-200 leading-relaxed bg-brand-black/60 p-3 rounded-xl border border-green-500/20">${esc(item.desc)}</p>
           
           ${extraLinksHTML}
 
-          ${item.tags && item.tags.length > 0 ? `<div class="flex flex-wrap gap-1">${item.tags.map(t => `<span class="text-[10px] px-2 py-0.5 rounded bg-cyan-950/60 text-cyan-300 border border-cyan-500/30">#${t}</span>`).join('')}</div>` : ''}
+          ${item.tags && item.tags.length > 0 ? `<div class="flex flex-wrap gap-1">${item.tags.map(t => `<span class="text-[10px] px-2 py-0.5 rounded bg-green-950/60 text-green-300 border border-green-500/30">#${esc(t)}</span>`).join('')}</div>` : ''}
           
           <div class="pt-2">
             <span class="text-[10px] text-slate-400 uppercase tracking-wider block mb-2">Verfügbare Mirrors & Plattformen:</span>
             <div class="flex flex-wrap gap-2">
-              ${item.trailerUrl ? `<button onclick="openTrailerModal('${item.trailerUrl}', '${item.title}')" class="glossy-button px-3 py-2 bg-purple-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-play"></i> Trailer abspielen</button>` : ''}
-              ${item.kodiUrl ? `<button onclick="triggerDownload('${item.id}', '${item.kodiUrl}', 'Kodi ZIP')" class="glossy-button px-3 py-2 bg-blue-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-cube"></i> Kodi Addon</button>` : ''}
-              ${item.apkUrl ? `<button onclick="triggerDownload('${item.id}', '${item.apkUrl}', 'Android APK')" class="glossy-button px-3 py-2 bg-emerald-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-brands fa-android"></i> Android APK</button>` : ''}
-              ${item.htmlUrl ? `<a href="${item.htmlUrl}" target="_blank" onclick="trackClick('${item.id}')" class="glossy-button px-3 py-2 bg-cyan-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-globe"></i> HTML Web-Link</a>` : ''}
+              ${item.trailerUrl ? `<button onclick="openTrailerModal('${item.id}')" class="glossy-button px-3 py-2 bg-red-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-play"></i> Trailer abspielen</button>` : ''}
+              ${item.tracks ? `<button onclick="openMusicModal('${item.id}')" class="glossy-button px-3 py-2 bg-red-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-music"></i> Playlist abspielen</button>` : ''}
+              ${item.kodiUrl ? `<button onclick="triggerDownload('${item.id}', 'kodi')" class="glossy-button px-3 py-2 bg-blue-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-cube"></i> Kodi Addon</button>` : ''}
+              ${item.apkUrl ? `<button onclick="triggerDownload('${item.id}', 'apk')" class="glossy-button px-3 py-2 bg-green-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-brands fa-android"></i> Android APK</button>` : ''}
+              ${item.htmlUrl ? `<a href="${item.htmlUrl}" target="_blank" onclick="trackClick('${item.id}')" class="glossy-button px-3 py-2 bg-orange-600 text-white text-xs font-bold rounded-lg flex items-center gap-1.5"><i class="fa-solid fa-globe"></i> HTML Web-Link</a>` : ''}
             </div>
           </div>
         </div>
@@ -1072,11 +1169,56 @@
       document.getElementById('modal-detail').classList.add('hidden');
     }
 
+    let musicTracks = [];
+    let musicIndex = 0;
+    let musicItemId = null;
+
+    function openMusicModal(id) {
+      const item = projects.find(p => p.id === id);
+      if (!item || !item.tracks || item.tracks.length === 0) return;
+      musicItemId = id;
+      musicTracks = item.tracks;
+      document.getElementById('music-title').innerText = item.title;
+      document.getElementById('modal-music').classList.remove('hidden');
+      playTrack(0);
+    }
+
+    function renderMusicList() {
+      document.getElementById('music-list').innerHTML = musicTracks.map((t, i) => `
+        <div class="flex items-center gap-2 p-2 rounded-lg border cursor-pointer ${i === musicIndex ? 'border-green-400 bg-green-500/15' : 'border-white/10 bg-white/5'}" onclick="playTrack(${i})">
+          <span class="w-6 text-center text-[11px] ${i === musicIndex ? 'text-green-300' : 'text-slate-400'}">${i === musicIndex ? '<i class="fa-solid fa-volume-high"></i>' : i + 1}</span>
+          <span class="flex-1 text-xs text-white truncate">${esc(t.title)}</span>
+          <a href="${esc(t.url)}" download target="_blank" rel="noopener" title="MP3 herunterladen" onclick="event.stopPropagation(); incrementDownload('${musicItemId}')" class="p-1.5 rounded-lg bg-slate-800 hover:bg-orange-600 text-slate-300 hover:text-white text-xs"><i class="fa-solid fa-download"></i></a>
+        </div>
+      `).join('');
+    }
+
+    function playTrack(i) {
+      if (i < 0 || i >= musicTracks.length) return;
+      musicIndex = i;
+      const player = document.getElementById('music-player');
+      player.src = musicTracks[i].url;
+      player.play().catch(e => console.log('Autoplay blockiert:', e));
+      document.getElementById('music-now').innerText = musicTracks[i].title;
+      renderMusicList();
+    }
+
+    function closeMusicModal() {
+      const player = document.getElementById('music-player');
+      player.pause();
+      player.removeAttribute('src');
+      player.load();
+      document.getElementById('modal-music').classList.add('hidden');
+    }
+
     function showToast(msg) {
       const container = document.getElementById('toast-container');
       const toast = document.createElement('div');
-      toast.className = `pointer-events-auto glossy-reflection px-3 py-2 rounded-lg border border-cyan-400 bg-brand-card text-white text-xs font-bold shadow-[0_0_15px_rgba(0,240,255,0.4)] flex items-center space-x-2`;
-      toast.innerHTML = `<i class="fa-solid fa-circle-check text-cyan-400 text-sm"></i><span>${msg}</span>`;
+      toast.className = `pointer-events-auto glossy-reflection px-3 py-2 rounded-lg border border-green-400 bg-brand-card text-white text-xs font-bold shadow-[0_0_15px_rgba(34, 197, 94,0.4)] flex items-center space-x-2`;
+      toast.innerHTML = '<i class="fa-solid fa-circle-check text-green-400 text-sm"></i>';
+      const span = document.createElement('span');
+      span.textContent = msg;
+      toast.appendChild(span);
       container.appendChild(toast);
       setTimeout(() => toast.remove(), 2000);
     }
